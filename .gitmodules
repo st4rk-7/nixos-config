@@ -1,0 +1,15 @@
+[submodule "home/st4rk-thinkpad/desktop/x11/src/dmenu"]
+	path = home/st4rk-thinkpad/desktop/x11/src/dmenu
+	url = https://github.com/st4rk-7/dmenu.git
+[submodule "home/st4rk-thinkpad/desktop/x11/src/dwm"]
+	path = home/st4rk-thinkpad/desktop/x11/src/dwm
+	url = https://github.com/st4rk-7/dwm.git
+[submodule "home/st4rk-thinkpad/desktop/x11/src/dwmblocks"]
+	path = home/st4rk-thinkpad/desktop/x11/src/dwmblocks
+	url = https://github.com/st4rk-7/dwmblocks.git
+[submodule "home/st4rk-thinkpad/desktop/x11/src/st"]
+	path = home/st4rk-thinkpad/desktop/x11/src/st
+	url = https://github.com/st4rk-7/st.git
+[submodule "home/st4rk-thinkpad/desktop/x11/src/slock"]
+	path = home/st4rk-thinkpad/desktop/x11/src/slock
+	url = https://github.com/st4rk-7/slock.git

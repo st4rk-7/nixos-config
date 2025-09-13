@@ -1,0 +1,113 @@
+commit 612d35605c049905dbe5c5b8fdf34ca688a3b680
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Fri Sep 13 11:15:00 2024 +0000
+
+    update
+
+commit 7800e6dd6cef0d5bab7ec88259e0809882e0151a
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Fri Sep 13 11:15:00 2024 +0000
+
+    flack lock update
+
+commit 2f5acceafff2a2303cbf809f3b02cec27e303538
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Fri Sep 13 11:15:00 2024 +0000
+
+    feat(home):shared
+
+commit b508e23bf8baed308d5e3f68ae5b978907894843
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Fri Sep 13 11:15:00 2024 +0000
+
+    feat:mkshell
+
+commit 6a7f5f240a9eb6fca9157f237289bb28c669cbb7
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Fri Sep 13 11:15:00 2024 +0000
+
+    feat:desktop
+
+commit 4fc8b01f3986ca3fc21d4aaace8b81534980e49a
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Fri Sep 13 09:45:00 2024 +0000
+
+    feat(x11): integrate suckless into home-manager
+
+commit 32b3add89ec8274f95168a42debb275e5f5bdcae
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Thu Jun 20 18:30:00 2024 +0000
+
+    feat(cli):fastfetch
+
+commit e5cf6b33c6fcce9e5d01c3b95bbe16fd72e297e5
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Thu Sep 12 17:00:00 2024 +0000
+
+    feat(x11): sucless:dmenu,st,dmenu,dwmblocks,slock
+
+commit 5734735393fe0f24d41f4c41720f4d67b774898e
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Thu Sep 12 10:00:00 2024 +0000
+
+    feat(x11): dwm
+
+commit 2cc43ee89cb461f9bcdf23f7b2b58146a3a51d3c
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Wed Sep 11 17:20:00 2024 +0000
+
+    feat:scripts
+
+commit fd7dffaf5c7bed39291c6029c13392180e935ebd
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Wed Sep 11 15:00:00 2024 +0000
+
+    feat(editors): helix
+
+commit ae19d606e1b53f8e202fe608f43cae9efee4839d
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Wed Sep 11 13:30:00 2024 +0000
+
+    feat(shell):nushell, starship, and  shell tools
+
+commit 6ed8365666ffa512a7611b32e0f1a4c0799bdd16
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Wed Sep 11 11:00:00 2024 +0000
+
+    feat(apps): core apps
+
+commit be2cfa7fdcb420d356e44b91adc9ad0f9dc0652b
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Wed Sep 11 09:15:00 2024 +0000
+
+    feat(wayland): niri :)
+
+commit 6ebf110b6a396fcf9b2ba088b6a22bd63d76feec
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Tue Sep 10 18:00:00 2024 +0000
+
+    feat(home):initial user configuration for st4rk-thinkpad
+
+commit a3ef172196303f91c12bd74be366fc986d1b0af5
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Tue Sep 10 16:45:00 2024 +0000
+
+    feat(home): core home-manager configuration structure
+
+commit 6a84bc6b33141719d436473e9f13adcb774db213
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Tue Sep 10 14:00:00 2024 +0000
+
+    feat(nixos): host configuration for thinkpad
+
+commit 601c8c1ed22159f8f4a94ac486bcdc6ac20ff217
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Tue Sep 10 11:30:00 2024 +0000
+
+    feat(nixos): core nixos configuration structure with mkHost helper
+
+commit d472e11b4032e215681f63959e04c5f590bbabc3
+Author: st4rk-7 <st4rk.7@proton.me>
+Date:   Tue Sep 10 10:00:00 2024 +0000
+
+    Initial commit: flakes i/o
